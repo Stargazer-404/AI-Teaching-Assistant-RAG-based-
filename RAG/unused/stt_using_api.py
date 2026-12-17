@@ -45,7 +45,7 @@ print(translated_text)
 # from google import genai
 # from deep_translator import GoogleTranslator
 
-# api_key = "AQ.Ab8RN6KmYfFuzkUWuBiQK4cTv-9kbZ8qqNbm9nEEXKGuUULgRA"
+# api_key = ""
 
 # client = genai.Client(
 #     api_key=api_key,
