@@ -5,7 +5,7 @@ import assemblyai as aai
 # from deep_translator import GoogleTranslator
 
 
-aai.settings.api_key = "129d740a1b4c4ce4ae891b51fd4b22eb"
+aai.settings.api_key = ""
 
 audio_file = "audios/1.mp3"
 
