@@ -1,0 +1,1580 @@
+{
+  "chunks": [
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 0.0,
+      "end": 5.6000000000000005,
+      "text": " Today's video is about how to use audio, video and media elements in HTML."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 5.6000000000000005,
+      "end": 10.52,
+      "text": " I will be showing you the very first video that I made in HTML that I used in videos."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 10.52,
+      "end": 13.36,
+      "text": " I will be showing you the video that I used in autoplay."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 13.36,
+      "end": 15.64,
+      "text": " I will be showing you the muted video that I used in video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 15.64,
+      "end": 18.32,
+      "text": " And I will be showing you the video that I used in controls."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 18.32,
+      "end": 19.84,
+      "text": " Enable or disable."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 19.84,
+      "end": 25.48,
+      "text": " And I will be showing you the audio that I used in video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 25.48,
+      "end": 27.04,
+      "text": " So, this video is like Zerurk."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 27.04,
+      "end": 28.6,
+      "text": " And this video is very good."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 28.6,
+      "end": 30.84,
+      "text": " I will show you the examples that I used in video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 30.84,
+      "end": 32.72,
+      "text": " And I will show you the video that I used in video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 32.72,
+      "end": 35.24,
+      "text": " Let's roll the intro."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 44.24,
+      "end": 46.92,
+      "text": " So, I will be showing you the video that I used in folders."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 46.92,
+      "end": 49.480000000000004,
+      "text": " And I will shift right click and open with code."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 49.480000000000004,
+      "end": 51.760000000000005,
+      "text": " I will be showing you the video that I used in video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 51.760000000000005,
+      "end": 53.64,
+      "text": " In fact, I will be showing you the video that I used in index."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 83.72,
+      "end": 84.72,
+      "text": " We are going to play the video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 84.72,
+      "end": 88.04,
+      "text": " So, I will be showing you the video that I used in control."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 88.04,
+      "end": 90.68,
+      "text": " I will click on the preview menu."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 90.68,
+      "end": 93.08,
+      "text": " And I will show you the video that I used in video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 93.08,
+      "end": 95.76,
+      "text": " Now, the video is very good."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 95.76,
+      "end": 97.08,
+      "text": " What do you think?"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 97.08,
+      "end": 98.64,
+      "text": " What is the width of this video?"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 98.64,
+      "end": 101.72,
+      "text": " So, I will show you the video that the width is equal to 555 pixels."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 101.72,
+      "end": 104.2,
+      "text": " And I can see that it is 555 pixels."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 104.2,
+      "end": 105.56,
+      "text": " In fact, I will be showing the px clicker."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 105.56,
+      "end": 107.08,
+      "text": " I will show the 555."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 107.08,
+      "end": 109.24000000000001,
+      "text": " If you see my px clicker, it is not good."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 109.24000000000001,
+      "end": 111.12,
+      "text": " It is not good."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 111.12,
+      "end": 113.92,
+      "text": " So, I have width is equal to 555."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 113.92,
+      "end": 117.52000000000001,
+      "text": " I have height is equal to 555."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 117.52000000000001,
+      "end": 118.52000000000001,
+      "text": " So, I have to go to 255."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 118.52000000000001,
+      "end": 121.52000000000001,
+      "text": " In fact, I have to go to 255."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 121.52000000000001,
+      "end": 123.52000000000001,
+      "text": " So, I have to play it."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 123.52000000000001,
+      "end": 125.52000000000001,
+      "text": " I have to control it."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 125.52000000000001,
+      "end": 126.52000000000001,
+      "text": " I have to play it."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 126.52000000000001,
+      "end": 128.52,
+      "text": " America is a little bit different."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 128.52,
+      "end": 129.52,
+      "text": " I have to play it."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 129.52,
+      "end": 130.52,
+      "text": " I have to play it."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 130.52,
+      "end": 131.52,
+      "text": " US is better than US."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 131.52,
+      "end": 132.52,
+      "text": " I have to play it."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 132.52,
+      "end": 133.52,
+      "text": " I have to play it."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 133.52,
+      "end": 134.52,
+      "text": " I have to play it."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 134.52,
+      "end": 138.52,
+      "text": " What is the difference between video and video?"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 198.92000000000002,
+      "end": 202.24,
+      "text": " We are Smith"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 203.92000000000002,
+      "end": 205.92000000000002,
+      "text": " We are realistically aranchez"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 205.92000000000002,
+      "end": 207.92000000000002,
+      "text": " What I was thinking auto play"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 207.92000000000002,
+      "end": 209.96,
+      "text": "Music game"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 209.96,
+      "end": 210.96,
+      "text": " In which you have many attributes"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 210.96,
+      "end": 213.12,
+      "text": " We have video"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 213.12,
+      "end": 214.12,
+      "text": " It must be play"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 214.12,
+      "end": 216.12,
+      "text": " You have to play to loop"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 216.12,
+      "end": 217.12,
+      "text": " I can play however"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 217.12,
+      "end": 219.84,
+      "text": " Pakistan"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 219.84,
+      "end": 221.32000000000002,
+      "text": " It should be start"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 221.32000000000002,
+      "end": 223.72,
+      "text": " I can only play in some breakout period"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 223.72,
+      "end": 225.92000000000002,
+      "text": " If it is loop"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 225.92000000000002,
+      "end": 227.92000000000002,
+      "text": " These are thebrown attribute"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 257.92,
+      "end": 260.06,
+      "text": " poster poster for the modern to memory."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 260.06,
+      "end": 262.68,
+      "text": " I'm going to be the major download or JPG."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 262.76,
+      "end": 263.08000000000004,
+      "text": " Okay."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 263.38,
+      "end": 268.26,
+      "text": " I don't have a breakdown poster is equal to, or my little download or JPG though."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 268.3,
+      "end": 268.90000000000003,
+      "text": " I'll do the good."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 268.90000000000003,
+      "end": 269.82,
+      "text": " You could just tell us the key."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 269.90000000000003,
+      "end": 270.40000000000003,
+      "text": " Do you get us?"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 270.40000000000003,
+      "end": 271.54,
+      "text": " There's the great poster for play."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 271.54,
+      "end": 272.94,
+      "text": " Caroma to video play."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 272.94,
+      "end": 273.14000000000004,
+      "text": " Okay."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 273.5,
+      "end": 274.46000000000004,
+      "text": " So it was a thumbnail."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 274.54,
+      "end": 275.66,
+      "text": " They get YouTube video thumbnail."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 275.66,
+      "end": 278.54,
+      "text": " They cannot be the best poster attribute though."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 278.54,
+      "end": 278.84000000000003,
+      "text": " Yes."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 278.84000000000003,
+      "end": 279.82,
+      "text": " I attribute you have."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 279.82,
+      "end": 281.94,
+      "text": " I'll use cars up to the width and height of copa."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 281.94,
+      "end": 284.02000000000004,
+      "text": " I key video dimension was specified."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 284.02,
+      "end": 285.56,
+      "text": " rt that seemed minuteSummer, right?"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 285.56,
+      "end": 286.4,
+      "text": " I don't write good enough."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 286.41999999999996,
+      "end": 293.85999999999996,
+      "text": " So I hope that she summoned mobile up local is KRe Kindle"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 293.88,
+      "end": 296.94,
+      "text": " the top of videos because I reject them straight forward."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 297.09999999999997,
+      "end": 303.46,
+      "text": " My .com, fir mark versus the grade to quick was, was the rough"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 303.46,
+      "end": 304.91999999999996,
+      "text": " Sarah Darley."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 304.97999999999996,
+      "end": 306.35999999999996,
+      "text": " That the heading of the Cross quick quiz."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 307.24,
+      "end": 308.08,
+      "text": " Tak methamphetamine."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 309.74,
+      "end": 309.85999999999996,
+      "text": " Yeah."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 399.86,
+      "end": 401.86,
+      "text": " and it is not a bad idea to play it."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 401.86,
+      "end": 402.86,
+      "text": " It is a great idea."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 402.86,
+      "end": 405.86,
+      "text": " It is a great idea to play it in a barber mode."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 405.86,
+      "end": 408.86,
+      "text": " So, you can play it in mp3."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 408.86,
+      "end": 413.86,
+      "text": " So, the use cases are that you can play it in mp3 and repeat it."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 413.86,
+      "end": 417.86,
+      "text": " So, you can use it in the same way as you can play it in mp3."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 417.86,
+      "end": 421.86,
+      "text": " And, the other thing is that you can mute the audio."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 421.86,
+      "end": 425.86,
+      "text": " And, definitely, you can mute most of the audio in most of the cases."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 455.86,
+      "end": 460.86,
+      "text": " So, I have explained to you that the preload attribute is the default value."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 460.86,
+      "end": 466.86,
+      "text": " It indicates that the browser should not preload the audio at all."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 466.86,
+      "end": 471.86,
+      "text": " So, if you have preloaded the audio in the same way as the browser,"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 471.86,
+      "end": 473.86,
+      "text": " you can fetch the preload attribute."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 473.86,
+      "end": 475.86,
+      "text": " You can't use the preload attribute."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 475.86,
+      "end": 478.86,
+      "text": " So, preload is equal to none, default value."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 478.86,
+      "end": 483.86,
+      "text": " If you have preloaded the metadata, then the browser will not be able to load the audio file."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 483.86,
+      "end": 490.86,
+      "text": " So, if you have preloaded the information, then the browser will not be able to load the audio file."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 490.86,
+      "end": 495.86,
+      "text": " If you have preloaded the data, then it will not be able to be downloaded or automatically loaded."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 495.86,
+      "end": 499.86,
+      "text": " Its user play will not be able to load the audio."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 499.86,
+      "end": 501.86,
+      "text": " So, the preload attribute will be reduced."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 501.86,
+      "end": 505.86,
+      "text": " If you have preloaded the interviews, you will be able to preload the attributes."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 505.86,
+      "end": 506.86,
+      "text": " So, what is the point of preloading the attributes?"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 506.86,
+      "end": 514.5600000000001,
+      "text": " WithADA, it is a TV show, and it cameras playlists, corporate US television programs and stories"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 514.5600000000001,
+      "end": 517.38,
+      "text": " which have helped surrealact TV and all over the world."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 517.38,
+      "end": 520.86,
+      "text": " I know that this is a new thing which is getting produced, I have researched it, and haveVideo"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 520.86,
+      "end": 523.88,
+      "text": " Ambassador fool have also been given there."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 523.88,
+      "end": 527.82,
+      "text": " I know that I also started with the star's, which helped me, I know that forad Dipcar"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 527.82,
+      "end": 533.86,
+      "text": " said that these are great video or audio tags perhaps, man, I along all my various attributes"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 533.86,
+      "end": 534.86,
+      "text": " as well."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 534.86,
+      "end": 539.02,
+      "text": " I use it for my own images, so I can use it for my own videos."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 539.02,
+      "end": 542.86,
+      "text": " I think that's the reason why I use it for my own replit."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 542.86,
+      "end": 547.34,
+      "text": " I will use it for my own replit, but replit.com is an amazing website."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 547.34,
+      "end": 550.0600000000001,
+      "text": " I will use it for my own use."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 550.0600000000001,
+      "end": 552.0600000000001,
+      "text": " HTML is also available."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 552.0600000000001,
+      "end": 554.14,
+      "text": " I will use it for my own replit."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 554.14,
+      "end": 556.14,
+      "text": " iOS, Android, so I will try it out."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 556.14,
+      "end": 559.1800000000001,
+      "text": " I will see if I can use it for my own recording."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 559.1800000000001,
+      "end": 561.58,
+      "text": " I think that's the reason why I use it for my own videos."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 561.58,
+      "end": 565.0200000000001,
+      "text": " Most of the videos I use, I prefer them."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 565.0200000000001,
+      "end": 567.58,
+      "text": " I will show you the videos from VS4."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 567.58,
+      "end": 570.5400000000001,
+      "text": " But I will show you the replit."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 570.5400000000001,
+      "end": 571.82,
+      "text": " In fact, videos are replit."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 571.82,
+      "end": 573.98,
+      "text": " I will show you the topic of SVG."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 573.98,
+      "end": 575.98,
+      "text": " It is related to SVG."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 575.98,
+      "end": 583.1800000000001,
+      "text": " SVG is a format that is used to create high graphics."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 583.1800000000001,
+      "end": 584.22,
+      "text": " It is a vector image."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 584.22,
+      "end": 586.7800000000001,
+      "text": " It is a circle that is used to create high graphics."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 586.7800000000001,
+      "end": 591.5,
+      "text": " SVG is used to create high graphics."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 591.98,
+      "end": 592.86,
+      "text": " It is called IMG."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 592.86,
+      "end": 594.38,
+      "text": " I will show you the SVG."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 594.38,
+      "end": 596.94,
+      "text": " It is called circular SVG."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 596.94,
+      "end": 599.98,
+      "text": " It is called video, audio SVG."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 599.98,
+      "end": 601.34,
+      "text": " It is called inline elements."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 601.34,
+      "end": 603.74,
+      "text": " It is the one that I will show you."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 603.74,
+      "end": 605.34,
+      "text": " I will show you the SVG file."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 605.34,
+      "end": 609.42,
+      "text": " What is the SVG file?"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 609.42,
+      "end": 614.86,
+      "text": " It is called img.svg."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 614.86,
+      "end": 616.86,
+      "text": " It is called img.svg."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 616.86,
+      "end": 619.66,
+      "text": " It is called img.svg."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 620.2199999999999,
+      "end": 622.6999999999999,
+      "text": " It is called img.svg."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 622.6999999999999,
+      "end": 626.2199999999999,
+      "text": " It is called img.svg."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 626.2199999999999,
+      "end": 630.3,
+      "text": " It is called img.svg."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 630.3,
+      "end": 634.86,
+      "text": " It is called img.svg."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 634.86,
+      "end": 635.9,
+      "text": " What is the SVG file?"
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 635.9,
+      "end": 642.14,
+      "text": " SVG is the SVG file in the browser."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 642.14,
+      "end": 645.5799999999999,
+      "text": " SVG file is the one in the browser."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 645.5799999999999,
+      "end": 649.1,
+      "text": " It is called declaration."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 649.26,
+      "end": 652.0600000000001,
+      "text": " I will show you the SVG file not showing."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 652.0600000000001,
+      "end": 655.58,
+      "text": " It is called the stack overflow."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 655.58,
+      "end": 660.22,
+      "text": " It is called the XML file."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 660.22,
+      "end": 662.0600000000001,
+      "text": " It is called add."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 662.0600000000001,
+      "end": 664.0600000000001,
+      "text": " It is called namespace declaration."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 664.0600000000001,
+      "end": 666.94,
+      "text": " SVG is not added to the app."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 666.94,
+      "end": 669.4200000000001,
+      "text": " It is also added to SVG."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 669.4200000000001,
+      "end": 670.78,
+      "text": " It is very important."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 670.78,
+      "end": 674.14,
+      "text": " It is very important to the future websites."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 674.14,
+      "end": 677.1800000000001,
+      "text": " I will show you the problem."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 677.18,
+      "end": 680.8599999999999,
+      "text": " I will show you the problem."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 680.8599999999999,
+      "end": 684.4599999999999,
+      "text": " I will show you the problem."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 684.4599999999999,
+      "end": 685.7399999999999,
+      "text": " Let's talk about iframes."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 685.7399999999999,
+      "end": 687.9799999999999,
+      "text": " Iframes are very simple."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 687.9799999999999,
+      "end": 691.9,
+      "text": " Iframes are the two websites that embed the website."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 691.9,
+      "end": 695.0999999999999,
+      "text": " If you look at the web page, it is embedded."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 695.0999999999999,
+      "end": 698.06,
+      "text": " I will show you the iframe."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 698.06,
+      "end": 701.74,
+      "text": " If you look at iframe, it is a URL that you copy."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 701.74,
+      "end": 703.66,
+      "text": " It is a page that you paste."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 703.66,
+      "end": 708.4599999999999,
+      "text": " You can see that the website is embedded."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 708.4599999999999,
+      "end": 711.3399999999999,
+      "text": " I will show you the iframe."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 711.3399999999999,
+      "end": 714.9399999999999,
+      "text": " You can see that it is embedded."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 714.9399999999999,
+      "end": 717.26,
+      "text": " I will show you the height."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 717.26,
+      "end": 718.9399999999999,
+      "text": " It is equal to width."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 718.9399999999999,
+      "end": 721.74,
+      "text": " It is equal to 122."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 721.74,
+      "end": 723.74,
+      "text": " Height is equal to 444."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 723.74,
+      "end": 726.78,
+      "text": " This is the height."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 726.78,
+      "end": 729.42,
+      "text": " I will show you the width."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 729.42,
+      "end": 731.42,
+      "text": " I will show you the width."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 731.42,
+      "end": 732.86,
+      "text": " Let's see the width."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 732.86,
+      "end": 735.5,
+      "text": " It is 3 to 2."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 735.5,
+      "end": 739.5799999999999,
+      "text": " This is the website that embeds the website."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 739.5799999999999,
+      "end": 741.5,
+      "text": " This is the website that embeds the website."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 741.5,
+      "end": 743.74,
+      "text": " This is the use of iframe in YouTube video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 743.74,
+      "end": 746.78,
+      "text": " You can see that the YouTube video is shared."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 746.78,
+      "end": 749.42,
+      "text": " It is embedded in the video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 749.42,
+      "end": 752.38,
+      "text": " It is the start of the video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 752.38,
+      "end": 755.5799999999999,
+      "text": " It is the time that the video is started."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 755.58,
+      "end": 758.0600000000001,
+      "text": " It is the point where you share the video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 758.0600000000001,
+      "end": 760.46,
+      "text": " It is the time that you share the video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 760.46,
+      "end": 762.46,
+      "text": " We will show you the start of the video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 762.46,
+      "end": 764.7800000000001,
+      "text": " We will show you the start of the video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 764.7800000000001,
+      "end": 766.7800000000001,
+      "text": " You can see that the video is shared."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 766.7800000000001,
+      "end": 769.26,
+      "text": " It is shared by embedding."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 769.26,
+      "end": 771.26,
+      "text": " It is started at 1219."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 771.26,
+      "end": 773.26,
+      "text": " You can copy the video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 773.26,
+      "end": 775.26,
+      "text": " You can see that the code is added."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 775.26,
+      "end": 777.1,
+      "text": " You can see the iframe."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 777.1,
+      "end": 779.1,
+      "text": " You can see that the iframe has been saved."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 779.1,
+      "end": 781.1,
+      "text": " It is word wrapped."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 781.1,
+      "end": 783.1,
+      "text": " It is the size of the code."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 783.34,
+      "end": 786.22,
+      "text": " I will show you the page that I have made."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 786.22,
+      "end": 790.94,
+      "text": " I will show you the video that is embedded in the video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 790.94,
+      "end": 793.74,
+      "text": " I hope that you will enjoy this video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 793.74,
+      "end": 796.94,
+      "text": " I will show you how to use Media HTML."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 796.94,
+      "end": 800.86,
+      "text": " It is pretty much the topic that I will talk about in this video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 800.86,
+      "end": 803.5,
+      "text": " But pretty much that is all about Media HTML."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 803.5,
+      "end": 805.5,
+      "text": " Audio, video, media."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 805.5,
+      "end": 808.94,
+      "text": " This is what you will use 95% of the time."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 808.94,
+      "end": 810.62,
+      "text": " I will show you a quick quiz."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 810.62,
+      "end": 817.5,
+      "text": " This quiz is about how to create a website that shows videos of different categories."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 817.5,
+      "end": 820.62,
+      "text": " And audio of different categories."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 820.62,
+      "end": 826.0600000000001,
+      "text": " You can use YouTube videos in an iframe using YouTube embedding feature."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 826.0600000000001,
+      "end": 830.62,
+      "text": " You can see that this is the website that I have created."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 830.62,
+      "end": 832.62,
+      "text": " I have created a few content."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 832.62,
+      "end": 837.42,
+      "text": " I have created video tags and YouTube shared features."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 837.42,
+      "end": 841.5799999999999,
+      "text": " I have created a YouTube video embedding feature."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 841.5799999999999,
+      "end": 844.38,
+      "text": " And I have created a few content."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 844.38,
+      "end": 846.38,
+      "text": " You can also get comments."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 846.38,
+      "end": 850.38,
+      "text": " I will explain the code in the next video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 850.38,
+      "end": 852.38,
+      "text": " But this quiz is going to be returned."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 852.38,
+      "end": 859.18,
+      "text": " And in the comment section, you can access the video's playlist."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 859.18,
+      "end": 860.62,
+      "text": " That's it for this video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 860.62,
+      "end": 862.62,
+      "text": " Thank you so much guys for watching this video."
+    },
+    {
+      "number": "10",
+      "title": "Video, Audio & Media in HTML",
+      "start": 862.62,
+      "end": 865.18,
+      "text": " And I will see you next time."
+    }
+  ],
+  "text": " Today's video is about how to use audio, video and media elements in HTML. I will be showing you the very first video that I made in HTML that I used in videos. I will be showing you the video that I used in autoplay. I will be showing you the muted video that I used in video. And I will be showing you the video that I used in controls. Enable or disable. And I will be showing you the audio that I used in video. So, this video is like Zerurk. And this video is very good. I will show you the examples that I used in video. And I will show you the video that I used in video. Let's roll the intro. So, I will be showing you the video that I used in folders. And I will shift right click and open with code. I will be showing you the video that I used in video. In fact, I will be showing you the video that I used in index. We are going to play the video. So, I will be showing you the video that I used in control. I will click on the preview menu. And I will show you the video that I used in video. Now, the video is very good. What do you think? What is the width of this video? So, I will show you the video that the width is equal to 555 pixels. And I can see that it is 555 pixels. In fact, I will be showing the px clicker. I will show the 555. If you see my px clicker, it is not good. It is not good. So, I have width is equal to 555. I have height is equal to 555. So, I have to go to 255. In fact, I have to go to 255. So, I have to play it. I have to control it. I have to play it. America is a little bit different. I have to play it. I have to play it. US is better than US. I have to play it. I have to play it. I have to play it. What is the difference between video and video? We are Smith We are realistically aranchez What I was thinking auto playMusic game In which you have many attributes We have video It must be play You have to play to loop I can play however Pakistan It should be start I can only play in some breakout period If it is loop These are thebrown attribute poster poster for the modern to memory. I'm going to be the major download or JPG. Okay. I don't have a breakdown poster is equal to, or my little download or JPG though. I'll do the good. You could just tell us the key. Do you get us? There's the great poster for play. Caroma to video play. Okay. So it was a thumbnail. They get YouTube video thumbnail. They cannot be the best poster attribute though. Yes. I attribute you have. I'll use cars up to the width and height of copa. I key video dimension was specified. rt that seemed minuteSummer, right? I don't write good enough. So I hope that she summoned mobile up local is KRe Kindle the top of videos because I reject them straight forward. My .com, fir mark versus the grade to quick was, was the rough Sarah Darley. That the heading of the Cross quick quiz. Tak methamphetamine. Yeah. and it is not a bad idea to play it. It is a great idea. It is a great idea to play it in a barber mode. So, you can play it in mp3. So, the use cases are that you can play it in mp3 and repeat it. So, you can use it in the same way as you can play it in mp3. And, the other thing is that you can mute the audio. And, definitely, you can mute most of the audio in most of the cases. So, I have explained to you that the preload attribute is the default value. It indicates that the browser should not preload the audio at all. So, if you have preloaded the audio in the same way as the browser, you can fetch the preload attribute. You can't use the preload attribute. So, preload is equal to none, default value. If you have preloaded the metadata, then the browser will not be able to load the audio file. So, if you have preloaded the information, then the browser will not be able to load the audio file. If you have preloaded the data, then it will not be able to be downloaded or automatically loaded. Its user play will not be able to load the audio. So, the preload attribute will be reduced. If you have preloaded the interviews, you will be able to preload the attributes. So, what is the point of preloading the attributes? WithADA, it is a TV show, and it cameras playlists, corporate US television programs and stories which have helped surrealact TV and all over the world. I know that this is a new thing which is getting produced, I have researched it, and haveVideo Ambassador fool have also been given there. I know that I also started with the star's, which helped me, I know that forad Dipcar said that these are great video or audio tags perhaps, man, I along all my various attributes as well. I use it for my own images, so I can use it for my own videos. I think that's the reason why I use it for my own replit. I will use it for my own replit, but replit.com is an amazing website. I will use it for my own use. HTML is also available. I will use it for my own replit. iOS, Android, so I will try it out. I will see if I can use it for my own recording. I think that's the reason why I use it for my own videos. Most of the videos I use, I prefer them. I will show you the videos from VS4. But I will show you the replit. In fact, videos are replit. I will show you the topic of SVG. It is related to SVG. SVG is a format that is used to create high graphics. It is a vector image. It is a circle that is used to create high graphics. SVG is used to create high graphics. It is called IMG. I will show you the SVG. It is called circular SVG. It is called video, audio SVG. It is called inline elements. It is the one that I will show you. I will show you the SVG file. What is the SVG file? It is called img.svg. It is called img.svg. It is called img.svg. It is called img.svg. It is called img.svg. It is called img.svg. It is called img.svg. What is the SVG file? SVG is the SVG file in the browser. SVG file is the one in the browser. It is called declaration. I will show you the SVG file not showing. It is called the stack overflow. It is called the XML file. It is called add. It is called namespace declaration. SVG is not added to the app. It is also added to SVG. It is very important. It is very important to the future websites. I will show you the problem. I will show you the problem. I will show you the problem. Let's talk about iframes. Iframes are very simple. Iframes are the two websites that embed the website. If you look at the web page, it is embedded. I will show you the iframe. If you look at iframe, it is a URL that you copy. It is a page that you paste. You can see that the website is embedded. I will show you the iframe. You can see that it is embedded. I will show you the height. It is equal to width. It is equal to 122. Height is equal to 444. This is the height. I will show you the width. I will show you the width. Let's see the width. It is 3 to 2. This is the website that embeds the website. This is the website that embeds the website. This is the use of iframe in YouTube video. You can see that the YouTube video is shared. It is embedded in the video. It is the start of the video. It is the time that the video is started. It is the point where you share the video. It is the time that you share the video. We will show you the start of the video. We will show you the start of the video. You can see that the video is shared. It is shared by embedding. It is started at 1219. You can copy the video. You can see that the code is added. You can see the iframe. You can see that the iframe has been saved. It is word wrapped. It is the size of the code. I will show you the page that I have made. I will show you the video that is embedded in the video. I hope that you will enjoy this video. I will show you how to use Media HTML. It is pretty much the topic that I will talk about in this video. But pretty much that is all about Media HTML. Audio, video, media. This is what you will use 95% of the time. I will show you a quick quiz. This quiz is about how to create a website that shows videos of different categories. And audio of different categories. You can use YouTube videos in an iframe using YouTube embedding feature. You can see that this is the website that I have created. I have created a few content. I have created video tags and YouTube shared features. I have created a YouTube video embedding feature. And I have created a few content. You can also get comments. I will explain the code in the next video. But this quiz is going to be returned. And in the comment section, you can access the video's playlist. That's it for this video. Thank you so much guys for watching this video. And I will see you next time."
+}

@@ -1,0 +1,5 @@
+You're referring to the HTML tag. The HTML tag is mentioned in the second video of your course, titled "Your First HTML Website". Specifically, the tag is mentioned at the start time of 591.7 seconds and end time of 593.02 seconds.
+
+In this video, you're explaining the basics of HTML and how it's used to create web pages. You're assuming that the student has a basic understanding of HTML and is looking to refresh their knowledge. The teacher is guiding the student to create their first HTML file and explaining the different elements of HTML, including the opening and closing tags.
+
+If you'd like to review this topic further, you can go back to video 2 of your course, titled "Your First HTML Website", and start playing from the timestamp of 591.7 seconds. This should give you a better understanding of where the HTML tag is mentioned in the video.

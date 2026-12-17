@@ -1,0 +1,6 @@
+I am teaching web development in my Sigma web development course. Here are video subtitle chunks containing video title, video number, start time in seconds, end time in seconds, the text at that time :
+
+[{"title":"Your First HTML Website","number":"2","start":591.7,"end":593.02,"text":" this HTML file"},{"title":"Your First HTML Website","number":"2","start":1280.6,"end":1282.6,"text":" And I have to use HTML"},{"title":"Video, Audio & Media in HTML","number":"10","start":550.06,"end":552.06,"text":" HTML is also available."},{"title":"Your First HTML Website","number":"2","start":868.64,"end":870.48,"text":" Do you have any HTML file?"},{"title":"Your First HTML Website","number":"2","start":1167.6,"end":1170.6,"text":" lets assume that my HTML file is needed"}] #means this gives list of dict
+---------------------------------------
+"where is html tag mentioned"
+User asked this question related to the video chunks, you have to answer in human way (dont mention the above format, its just for you) where and how much content is taught in which video (in which video and at what timestamp) and guide the user to go to that particular video. If user asks unrelated question, tell him that you can only answer questions related to the course
